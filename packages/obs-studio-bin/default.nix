@@ -1,7 +1,7 @@
 { pkgs, ... }:
 let
   inherit (pkgs) lib;
-  version = "32.2.2";
+  version = "33.0.1";
 in
 # nixpkgs' obs-studio is Linux-only; this is the official macOS build
 pkgs.stdenvNoCC.mkDerivation {
@@ -10,7 +10,7 @@ pkgs.stdenvNoCC.mkDerivation {
 
   src = pkgs.fetchurl {
     url = "https://github.com/obsproject/obs-studio/releases/download/${version}/OBS-Studio-${version}-macOS-Apple.dmg";
-    hash = "sha256-kg1vJnA9LfbkCFvTwcvtMEiDJQhBNsem6eNwIfvWqvc=";
+    hash = "sha256-PWsu7etWQWYCr2Na2royMn/fEf+dKAakzn1bYI3nMjg=";
   };
 
   sourceRoot = ".";

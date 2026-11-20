@@ -5,6 +5,7 @@
     ./omniwm.nix
     ./wallpaper.nix
     ./rex.nix
+    ./obs.nix
   ];
 
   programs.home-manager.enable = true;
