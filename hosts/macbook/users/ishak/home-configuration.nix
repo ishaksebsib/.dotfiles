@@ -6,6 +6,7 @@
     ./wallpaper.nix
     ./rex.nix
     ./obs.nix
+    ./ollama.nix
   ];
 
   programs.home-manager.enable = true;
