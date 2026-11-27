@@ -12,6 +12,7 @@
     ./nix-index.nix
     ./apps.nix
     ./torrential.nix
+    ./hex.nix
     ./flameshot.nix
     ./handy.nix
     ./t3code.nix

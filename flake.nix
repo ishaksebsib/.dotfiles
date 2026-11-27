@@ -20,6 +20,13 @@
 
     nix-index-database.url = "github:nix-community/nix-index-database";
     nix-index-database.inputs.nixpkgs.follows = "nixpkgs";
+
+    # Linux build of Hex, pinned to the release packages/hex-bin uses on macOS
+    # (bump both together); its own nixpkgs would bring an older glibc than
+    # the GPU drivers need
+    hex.url = "github:anomalyco/hex/v3.5.2";
+    hex.inputs.nixpkgs.follows = "nixpkgs";
+    hex.inputs.home-manager.follows = "home-manager";
   };
 
   outputs =
