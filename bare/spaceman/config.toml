@@ -1,6 +1,6 @@
-# Spaceman, set up like the OmniWM config it replaced. Built-in shortcuts
-# already match it: Option+1..0 / Option+Shift+1..0 switch to / move to
-# workspace 1..10, Option+H/J/K/L focus and Option+Shift+H/J/K/L move.
+# Spaceman, set up like the Hyprland binds. Built-in shortcuts already cover
+# Option+1..0 / Option+Shift+1..0 (switch to / move to workspace 1..10),
+# Option+H/J/K/L (focus) and Option+Shift+H/J/K/L (move).
 # Check edits with: spaceman config-check <this file>
 version = 1
 

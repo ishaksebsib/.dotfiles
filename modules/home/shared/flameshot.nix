@@ -13,7 +13,7 @@
     showDesktopNotification=false
     showHelp=false
     showSidePanelButton=false
-    ; Catppuccin Macchiato lavender, like the OmniWM border
+    ; Catppuccin Macchiato lavender
     uiColor=#b7bdf8
   ''
   # Hyprland has no screenshot portal flameshot can use; it captures via grim

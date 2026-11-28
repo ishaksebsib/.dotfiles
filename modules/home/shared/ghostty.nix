@@ -14,8 +14,7 @@
       window-padding-balance = true
       ${
         if pkgs.stdenv.hostPlatform.isDarwin then
-          # no visible titlebar, but the (hidden) close button stays, which
-          # OmniWM presses to close a window; no shadow between tiled windows,
+          # no visible titlebar and no shadow between tiled windows,
           # like Hyprland
           ''
             macos-titlebar-style = hidden

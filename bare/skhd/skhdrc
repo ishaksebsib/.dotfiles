@@ -27,6 +27,6 @@ shift + alt + cmd - o : osascript -e 'tell application "System Events" to restar
 alt - s : /etc/profiles/per-user/ishak/bin/flameshot gui --clipboard --accept-on-select
 shift + alt - s : /etc/profiles/per-user/ishak/bin/flameshot gui --clipboard
 
-# Caps+H (Cmd+H) hides the window/app in OmniWM, which has no setting to
-# turn that off; swallow the key
+# Caps+H (Cmd+H) hides the window/app, with no setting to turn that off;
+# swallow the key
 cmd - h : :

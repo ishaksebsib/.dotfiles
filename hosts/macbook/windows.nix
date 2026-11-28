@@ -7,8 +7,7 @@
       NSTableViewDefaultSizeMode = 2;
     };
 
-    # square window corners (rounding = 0); the same global keys OmniWM's
-    # "System-wide Window Corners" writes. Apps apply it after a full relaunch.
+    # square window corners (rounding = 0). Apps apply it after a full relaunch.
     CustomUserPreferences.NSGlobalDomain = {
       NSConvolutionOverride1 = 0.01;
       NSConvolutionOverride2 = 0.01;
