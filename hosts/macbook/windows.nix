@@ -1,4 +1,4 @@
-# Window look and behaviour to match Hyprland under OmniWM.
+# Window look and behaviour to match Hyprland under Spaceman.
 {
   system.defaults = {
     NSGlobalDomain = {
@@ -14,8 +14,8 @@
       NSConvolutionOverride2 = 0.01;
     };
 
-    # macOS's own tiling would fight OmniWM; the Option accelerator also
-    # collides with Option as the OmniWM modifier
+    # macOS's own tiling would fight Spaceman; the Option accelerator also
+    # collides with Option as the Spaceman modifier
     WindowManager = {
       EnableTilingByEdgeDrag = false;
       EnableTopTilingByEdgeDrag = false;

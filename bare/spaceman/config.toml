@@ -1,0 +1,38 @@
+# Spaceman, set up like the OmniWM config it replaced. Built-in shortcuts
+# already match it: Option+1..0 / Option+Shift+1..0 switch to / move to
+# workspace 1..10, Option+H/J/K/L focus and Option+Shift+H/J/K/L move.
+# Check edits with: spaceman config-check <this file>
+version = 1
+
+[shortcuts.bindings]
+"alt+f" = "fullscreen"
+"alt+shift+f" = "none"
+"alt+v" = "float"
+"alt+cmd+h" = "resize shrink"
+"alt+cmd+l" = "resize grow"
+"alt+cmd+k" = "resize shrink"
+"alt+cmd+j" = "resize grow"
+
+[labs]
+focus_follows_mouse = true
+
+# all ten workspaces on the laptop display (Spaceman puts 6-10 on a second one)
+[[workspaces]]
+workspace = 6
+monitor = "main"
+
+[[workspaces]]
+workspace = 7
+monitor = "main"
+
+[[workspaces]]
+workspace = 8
+monitor = "main"
+
+[[workspaces]]
+workspace = 9
+monitor = "main"
+
+[[workspaces]]
+workspace = 10
+monitor = "main"

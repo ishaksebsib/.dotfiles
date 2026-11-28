@@ -1,6 +1,6 @@
 # App launch keys, like the exec binds in bare/hypr/hyprland.conf.
-# Option is the mod key (Space-hold, via Kanata). Window keys live in OmniWM
-# (bare/omniwm/settings.toml); Option+R opens Spotlight (hosts/macbook/keyboard.nix).
+# Option is the mod key (Space-hold, via Kanata). Window keys live in Spaceman
+# (bare/spaceman/config.toml); Option+R opens Spotlight (hosts/macbook/keyboard.nix).
 
 # terminal: a new window in the running Ghostty, or start it
 alt - return : pgrep -xq ghostty && osascript -e 'tell application "Ghostty" to new window' || open -a Ghostty

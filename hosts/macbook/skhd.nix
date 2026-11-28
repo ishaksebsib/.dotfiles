@@ -1,4 +1,4 @@
-# skhd hotkey daemon for the app launch keys (bare/skhd/skhdrc); OmniWM can't
+# skhd hotkey daemon for the app launch keys (bare/skhd/skhdrc); Spaceman can't
 # launch apps. Not nix-darwin's services.skhd: that runs skhd from the Nix
 # store, which resets its Accessibility grant on every update.
 #

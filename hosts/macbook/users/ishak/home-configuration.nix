@@ -2,7 +2,7 @@
 {
   imports = [
     flake.homeModules.shared
-    ./omniwm.nix
+    ./spaceman.nix
     ./wallpaper.nix
     ./rex.nix
     ./obs.nix
