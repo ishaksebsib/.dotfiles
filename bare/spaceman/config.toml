@@ -16,6 +16,11 @@ version = 1
 [labs]
 focus_follows_mouse = true
 
+# Spaceman floats System Settings (and other small utilities) by default
+[[rules]]
+bundle_id = "com.apple.systempreferences"
+action = "tile"
+
 # all ten workspaces on the laptop display (Spaceman puts 6-10 on a second one)
 [[workspaces]]
 workspace = 6
