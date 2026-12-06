@@ -80,6 +80,7 @@ Use `lib.optionalAttrs` (not `mkIf`) when the *option itself* only exists on one
 8. **Never edit `hardware.nix`** (generated) or change an existing `stateVersion`.
 9. **New files request only the args they use** (`{ perSystem, ... }`, `{ hostName, ... }`), not `{ config, pkgs, ... }` boilerplate.
 10. **New flake inputs** set `inputs.nixpkgs.follows = "nixpkgs"` when they take nixpkgs; lock with `nix flake lock` (adds new inputs only) and confirm `git diff flake.lock` touches nothing else.
+11. **Updates only come from Nix.** Any app or tool with its own updater gets that updater turned off with the switch its developer documents (a defaults/policy key, env var or config setting), on every OS it is installed on — not only macOS — next to where it is installed, with a comment such as `# updates come from bumping <package/input>, not the in-app updater`. Write it where the app actually reads it: some apps read policy keys only from `/Library/Managed Preferences` (Chrome, Claude Desktop: a launchd daemon in `hosts/macbook/`), not from user defaults. Check whether the package already does it, and whether the app already defers to Nix by itself (e.g. detects `/nix/store`); if no switch exists on an OS, say so in a comment instead of patching the app.
 
 ## Verify every change
 
